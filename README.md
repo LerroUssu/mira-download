@@ -1,14 +1,36 @@
 <p align="center"><img src="mira.png" width="128" alt="Mira"></p>
+<h1 align="center">Mira</h1>
+<p align="center">PDFs, photos, films, songs and 3D files, all in one app for Windows.<br>In Explorer, press the space bar on a file to see it at once.</p>
+<p align="center"><a href="https://github.com/LerroUssu/mira-download/releases/latest/download/Mira.exe"><b>Download Mira.exe</b></a><br>For Windows 10 and 11</p>
 
-# Mira
+<p align="center"><img src="pictures/3d.webp" width="860" alt="Three rubber ducks open in Mira, one of them selected to be moved"></p>
 
-Opens PDFs, photos, films, songs and 3D files on Windows, and shows any of them with the space bar in Explorer.
+<table>
+<tr>
+<td width="50%"><img src="pictures/forms.webp" alt="A form filled in and signed"><br><b>Fill in and sign</b><br>Type in any form, tick its boxes and add your signature.</td>
+<td width="50%"><img src="pictures/photos.webp" alt="Text selected inside a photo, with a menu to copy or translate it"><br><b>Read the words in a photo</b><br>Select them, copy them, translate them.</td>
+</tr>
+<tr>
+<td width="50%"><img src="pictures/black-out.webp" alt="An invoice with its bank number blacked out"><br><b>Black out what is private</b><br>The words are really removed: even the search no longer finds them.</td>
+<td width="50%"><img src="pictures/chrome.webp" alt="The ducks turned to chrome"><br><b>Change a 3D model</b><br>Move its parts, change the material, the light and the camera.</td>
+</tr>
+</table>
 
-**[Download Mira.exe](https://github.com/LerroUssu/mira-download/releases/latest/download/Mira.exe)** for Windows 10 and 11
+## Also in Mira
+
+- **Photos:** crop, turn, change the size and the colours, remove the background, draw and write on them.
+- **PDFs:** highlight, add notes, move pages around, put several files together.
+- **Films:** cut a piece out and save it as a film or a GIF.
+
+## Install
 
 1. Open Mira.exe. If Windows says it does not know this app, choose **More info**, then **Run anyway**.
 2. Choose where Mira goes and press **Install**.
 
+## Updates
+
 Mira keeps herself up to date. You can turn that off in Settings › General, and see your version next to the latest one in Help › About Mira.
 
-To remove Mira: Windows Settings › Apps › Mira › Uninstall.
+## Uninstall
+
+Windows Settings › Apps › Mira › Uninstall.
