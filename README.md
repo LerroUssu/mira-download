@@ -14,13 +14,18 @@
 <td width="50%"><img src="pictures/black-out.webp" alt="An invoice with its bank number blacked out"><br><b>Black out what is private</b><br>The words are really removed: even the search no longer finds them.</td>
 <td width="50%"><img src="pictures/chrome.webp" alt="The ducks turned to chrome"><br><b>Change a 3D model</b><br>Move its parts, change the material, the light and the camera.</td>
 </tr>
+<tr>
+<td width="50%"><img src="pictures/space.webp" alt="A rubber duck shown in a small window"><br><b>Press the space bar</b><br>In Explorer, any file shows at once. Press it again and it is gone.</td>
+<td width="50%"><img src="pictures/opens.webp" alt="The list of kinds of files, with the pictures ticked"><br><b>Choose what opens in Mira</b><br>Tick the kinds of files you want, or everything in one press.</td>
+</tr>
 </table>
 
 ## Also in Mira
 
-- **Photos:** crop, turn, change the size and the colours, remove the background, draw and write on them.
-- **PDFs:** highlight, add notes, move pages around, put several files together.
-- **Films:** cut a piece out and save it as a film or a GIF.
+- **Photos:** crop, turn, change the size and the colours, remove the background, lift out what is in front, draw and write on them. Many at once too.
+- **Details:** see where and when a picture was made, and whether AI made it. Remove its place and hidden details.
+- **PDFs:** highlight, add notes, move pages around, put several files together, read on dark pages, follow links and come back.
+- **Films:** change the speed, copy one picture, cut a piece out and save it as a film or a GIF.
 
 ## Install
 
